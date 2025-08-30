@@ -1,6 +1,6 @@
-# Türkçe Konuşma Tanıma (ASR) Projesi
+# Konuşma Tanıma (ASR) Projesi
 
-Bu proje, Türkçe konuşmayı yazıya döken CTC tabanlı bir ASR sistemidir. Ham seslerden torchaudio ile özellik çıkarımı yapar ve CNN+GRU mimarisiyle eğitir. Eğitim sırasında `CTCLoss` ve `Adam` optimizasyonu tercih edilir.
+Bu proje, konuşmayı yazıya döken CTC tabanlı bir ASR sistemidir. Ham seslerden torchaudio ile özellik çıkarımı yapar ve CNN+GRU mimarisiyle eğitir. Eğitim sırasında `CTCLoss` ve `Adam` optimizasyonu tercih edilir.
 
 ## Kurulum
 
